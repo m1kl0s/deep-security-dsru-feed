@@ -1,18 +1,40 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Trend Micro – Deep Security Rule Updates</title><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Self-contained Deep Security Rule Update feed</description><atom:link href="https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml" rel="self" type="application/rss+xml"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Mon, 30 Nov 2026 20:03:00 +0000</lastBuildDate><item><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Deep Security Rule Update – full content embedded</description><content:encoded><![CDATA[Rule Update<br>
-26-086 (November 26, 2026)<br>
-Publish date: November 26, 2026<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Trend Micro – Deep Security Rule Updates</title><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Self-contained Deep Security Rule Update feed</description><atom:link href="https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml" rel="self" type="application/rss+xml"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Wed, 02 Dec 2026 04:09:44 +0000</lastBuildDate><item><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Deep Security Rule Update – full content embedded</description><content:encoded><![CDATA[Rule Update<br>
+26-087 (December 1, 2026)<br>
+Publish date: December 01, 2026<br>
 <h3>DESCRIPTION</h3>
 * indicates a new version of an existing rule<br>
 <h3>Deep Packet Inspection Rules:</h3>
-Web Client Mozilla Firefox<br>
-1012731* - Mozilla Firefox and Thunderbird Use-After-Free Vulnerability (CVE-2026-4696)<br>
-Web Server Common<br>
-1012827 - Apache HTTP Server Mod_Md Null Pointer Dereference Vulnerability (CVE-2026-106023)<br>
-1012815 - PHP-FPM Request Smuggling Vulnerability (CVE-2026-129289)<br>
+FTP Server IIS<br>
+1012733* - Microsoft Windows FTP Service Remote Code Execution Vulnerability (CVE-2026-49172)<br>
+Java RMI<br>
+1012824 - Quest Foglight for Databases External Control of File Path Remote Code Execution Vulnerability (CVE-2026-92189)<br>
+LiteLLM<br>
+1012828 - LiteLLM Arbitrary Code Execution Vulnerability (CVE-2026-40217)<br>
+OpenSSL<br>
+1012730* - GnuTLS DTLS Handshake Fragment Underflow Vulnerability (CVE-2026-33845)<br>
+Plex Media Server<br>
+1012817 - Plex Media Server Server-Side Request Forgery Vulnerability (CVE-2026-96652)<br>
+VMware vCenter SSO<br>
+1012841 - Broadcom VMware vCenter Server Authentication Bypass Vulnerability (CVE-2026-123890)<br>
+VoIP Smart<br>
+1012798* - FreeSWITCH SIP MESSAGE Handler Command Injection Vulnerability (CVE-2026-116779)<br>
+Web Application Common<br>
+1012833 - Quest Foglight for Databases Directory Traversal Remote Code Execution Vulnerability (CVE-2026-92192)<br>
+1012832 - Quest Foglight for Databases Incorrect Authorization Remote Code Execution Vulnerability (CVE-2026-92191)<br>
+1012820 - Quest Foglight for Databases XML External Entity Information Disclosure Vulnerability (CVE-2026-92185)<br>
+1012825 - REDCap Survey Passthru Remote Code Execution Vulnerability (CVE-2026-90817)<br>
+Web Application Tomcat<br>
+1012826 - Apache Axis Unsafe Reflection Vulnerability (CVE-2026-90436)<br>
+Web Server Adobe ColdFusion<br>
+1012806* - Adobe ColdFusion Scheduler Authentication Bypass Vulnerability (CVE-2013-0625)<br>
 Web Server HTTPS<br>
-1012812 - Ruby on Rails Active Storage Crafted MATLAB File Arbitrary File Read Vulnerability (CVE-2026-66066)<br>
+1012822 - Apache Roller XML-RPC Vendor Extension Deserialization Remote Code Execution Vulnerability (CVE-2026-129448)<br>
+1012829 - Memory Corruption Vulnerability in SAP NetWeaver AS ABAP (Internet Communication Manager) (CVE-2026-76964)<br>
+1012786* - Node.js TLS Certificate IPv4 dNSName SAN Vulnerability (CVE-2026-105483)<br>
+Web Server Miscellaneous<br>
+1005709* - IBM Tivoli Storage Manager Express CAD Service Buffer Overflow Vulnerability<br>
 <h3>Integrity Monitoring Rules:</h3>
-There are no new or updated Integrity Monitoring Rules in this Security Update.<br>
+1002780* - Microsoft Windows - Installed software attributes modified (ATT&CK T1195.002, T1554)<br>
 <h3>Log Inspection Rules:</h3>
-There are no new or updated Log Inspection Rules in this Security Update.<br>]]></content:encoded><guid isPermaLink="false">a01e4955502b0df85bbc1d1d8be069d5275375d45a329e7c8103f58c0dc9055e</guid><pubDate>Mon, 30 Nov 2026 20:03:00 +0000</pubDate></item></channel></rss>
+There are no new or updated Log Inspection Rules in this Security Update.<br>]]></content:encoded><guid isPermaLink="false">ec5eddf53df6489f1c11508fab27436eddb2c0f13a142921190e53b5072a2885</guid><pubDate>Wed, 02 Dec 2026 04:09:44 +0000</pubDate></item></channel></rss>
