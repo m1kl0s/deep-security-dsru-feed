@@ -1,27 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Trend Micro – Deep Security Rule Updates</title><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Self-contained Deep Security Rule Update feed</description><atom:link href="https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml" rel="self" type="application/rss+xml"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 17:50:53 +0000</lastBuildDate><item><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Deep Security Rule Update – full content embedded</description><content:encoded><![CDATA[Rule Update<br>
-26-097 (December 15, 2026)<br>
-Publish date: December 15, 2026<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Trend Micro – Deep Security Rule Updates</title><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Self-contained Deep Security Rule Update feed</description><atom:link href="https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml" rel="self" type="application/rss+xml"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Thu, 17 Dec 2026 14:02:45 +0000</lastBuildDate><item><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Deep Security Rule Update – full content embedded</description><content:encoded><![CDATA[Rule Update<br>
+26-098 (December 16, 2026)<br>
+Publish date: December 16, 2026<br>
 <h3>DESCRIPTION</h3>
 * indicates a new version of an existing rule<br>
 <h3>Deep Packet Inspection Rules:</h3>
-FUXA Server<br>
-1012866 - Web Application FUXA SQL Injection Vulnerability (CVE-2023-31719)<br>
-IRC Client Common<br>
-1012869 - UnrealIRCd Improper Neutralization of Delimiters Vulnerability (CVE-2026-114713)<br>
-Unix Samba<br>
-1012868 - Samba Named Pipe Path Traversal Vulnerability (CVE-2023-3961)<br>
-VMware Server<br>
-1012860 - VMware Aria Operations for Networks Command Injection Vulnerability (CVE-2023-20887)<br>
 Web Application Common<br>
-1012823 - Quest Foglight for Databases Directory Traversal Remote Code Execution Vulnerability (CVE-2026-92187)<br>
-1012858 - SugarCRM EmailTemplates Remote Code Execution Vulnerability (CVE-2023-22952)<br>
-Web Application Ruby Based<br>
-1012871 - Ruby Case Conversion Heap-Based Buffer Overflow Vulnerability (CVE-2026-132825)<br>
+1012880 - IceWarp OS Command Injection Vulnerability (CVE-2025-14500)<br>
+Web Application PHP Based<br>
+1012892 - Akaunting Report Management Stored Cross-Site Scripting Vulnerability (CVE-2026-11994)<br>
+1012881 - Devman OpenCart Google Marketing Tools Deserialization of Untrusted Data Vulnerability (CVE-2026-126961)<br>
 Web Server Common<br>
-1012876 - IBM Data Risk Manager OS Command Injection Vulnerability (CVE-2020-4428)<br>
-1012877 - IBM Data Risk Manager Path Traversal Vulnerability (CVE-2020-4430)<br>
+1012888 - Oracle APEX Missing Authorization Information Disclosure Vulnerability (CVE-2026-114849)<br>
 <h3>Integrity Monitoring Rules:</h3>
 There are no new or updated Integrity Monitoring Rules in this Security Update.<br>
 <h3>Log Inspection Rules:</h3>
-There are no new or updated Log Inspection Rules in this Security Update.<br>]]></content:encoded><guid isPermaLink="false">b3f5a64f2065c262701fbb93f10b3f6f51ad44b0721c27f9a3b62e7c57228617</guid><pubDate>Wed, 16 Dec 2026 17:50:53 +0000</pubDate></item></channel></rss>
+There are no new or updated Log Inspection Rules in this Security Update.<br>]]></content:encoded><guid isPermaLink="false">a1b8a81a450de37d37a0a0671894e7e76ceb0f3339cbe93a5e9f5c998c5001a1</guid><pubDate>Thu, 17 Dec 2026 14:02:45 +0000</pubDate></item></channel></rss>
