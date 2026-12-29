@@ -1,20 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Trend Micro – Deep Security Rule Updates</title><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Self-contained Deep Security Rule Update feed</description><atom:link href="https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml" rel="self" type="application/rss+xml"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Mon, 28 Dec 2026 17:35:26 +0000</lastBuildDate><item><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Deep Security Rule Update – full content embedded</description><content:encoded><![CDATA[Rule Update<br>
-26-101 (December 22, 2026)<br>
-Publish date: December 22, 2026<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Trend Micro – Deep Security Rule Updates</title><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Self-contained Deep Security Rule Update feed</description><atom:link href="https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml" rel="self" type="application/rss+xml"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>en</language><lastBuildDate>Tue, 29 Dec 2026 15:40:25 +0000</lastBuildDate><item><link>https://m1kl0s.github.io/deep-security-dsru-feed/deep_security_updates.xml</link><description>Deep Security Rule Update – full content embedded</description><content:encoded><![CDATA[Rule Update<br>
+26-102 (December 28, 2026)<br>
+Publish date: December 28, 2026<br>
 <h3>DESCRIPTION</h3>
 * indicates a new version of an existing rule<br>
 <h3>Deep Packet Inspection Rules:</h3>
-Decode Base64<br>
-1012813* - Oracle Java SE Base64 Decoder Heap Overflow Vulnerability (CVE-2026-114938)<br>
-Web Application Tomcat<br>
-1012903 - Apache Tomcat WebDAV Security Constraint Bypass Vulnerability (CVE-2026-138046)<br>
+Adobe Experience Manager<br>
+1012902 - Adobe Experience Manager SSRF Vulnerability (CVE-2025-54249)<br>
+Flowise<br>
+1012856 - FlowiseAI Flowise NodeVM Sandbox Escape Remote Code Execution (CVE-2026-46442)<br>
+Redis Server<br>
+1012895 - Redis Server Lua Functions Engine Use-After-Free Vulnerability (CVE-2026-23631)<br>
+Web Application Common<br>
+1012906 - Node.js V8 JSON.parse() Use-After-Free Remote Code Execution Vulnerability (CVE-2026-143945)<br>
 Web Server Common<br>
-1012904 - PHP mysqlnd SQL Injection Vulnerability (CVE-2026-151070)<br>
+1012907 - Lucee Administrator imgProcess.cfm Arbitrary File Write Vulnerability (CVE-2021-21307)<br>
+Web Server HTTPS<br>
+1012884 - QNAP Photo Station Path Traversal Vulnerability (CVE-2019-7194)<br>
 Web Server IIS<br>
-1012894 - Ajax.NET Professional Deserialization of Untrusted Data Vulnerability (CVE-2021-23758)<br>
 1012861* - Microsoft .NET Framework Remote Code Execution Vulnerability (CVE-2026-142748)<br>
 <h3>Integrity Monitoring Rules:</h3>
 There are no new or updated Integrity Monitoring Rules in this Security Update.<br>
 <h3>Log Inspection Rules:</h3>
-There are no new or updated Log Inspection Rules in this Security Update.<br>]]></content:encoded><guid isPermaLink="false">316174e89977f0a459dfcab36620312023ca241d58e5e85f3581adf0e4bd59ab</guid><pubDate>Mon, 28 Dec 2026 17:35:26 +0000</pubDate></item></channel></rss>
+There are no new or updated Log Inspection Rules in this Security Update.<br>]]></content:encoded><guid isPermaLink="false">5a86c0f55a431364b8c42ccea9e5e0d6f70b51747ef9ab19efa4420200e67392</guid><pubDate>Tue, 29 Dec 2026 15:40:25 +0000</pubDate></item></channel></rss>
